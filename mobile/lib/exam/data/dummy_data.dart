@@ -1,0 +1,32 @@
+import 'package:my_engine_exam_mob/exam/data/question_model.dart';
+
+final questions = [
+  QuestionModel(question: 'What is the capital of France?', options: ['Paris', 'London', 'Berlin', 'Madrid']),
+  QuestionModel(
+    question: 'What is the largest planet in our solar system?',
+    options: ['Earth', 'Mars', 'Jupiter', 'Saturn'],
+  ),
+  QuestionModel(question: 'Which planet is known as the Red Planet?', options: ['Venus', 'Mars', 'Jupiter', 'Saturn']),
+  QuestionModel(question: 'What is the capital of Egypt?', options: ['Cairo', 'Alexandria', 'Giza', 'Luxor']),
+  QuestionModel(question: 'What is the capital of KSA?', options: ['Riyadh', 'Jeddah', 'Dammam', 'Medina']),
+  QuestionModel(question: 'What is the chemical symbol for water?', options: ['H2O', 'CO2', 'O2', 'NaCl']),
+  QuestionModel(question: 'How many continents are there?', options: ['5', '6', '7', '8']),
+  QuestionModel(question: 'What is the smallest prime number?', options: ['1', '2', '3', '5']),
+  QuestionModel(question: 'Which ocean is the largest?', options: ['Atlantic', 'Indian', 'Pacific', 'Arctic']),
+  QuestionModel(question: 'What gas do plants absorb from the atmosphere?', options: ['Oxygen', 'Nitrogen', 'Carbon Dioxide', 'Hydrogen']),
+  QuestionModel(question: 'Who wrote "Romeo and Juliet"?', options: ['Charles Dickens', 'William Shakespeare', 'Mark Twain', 'Jane Austen']),
+  QuestionModel(question: 'What is the speed of light approximately?', options: ['300,000 km/s', '150,000 km/s', '500,000 km/s', '1,000,000 km/s']),
+  QuestionModel(question: 'Which element has the atomic number 1?', options: ['Helium', 'Hydrogen', 'Oxygen', 'Carbon']),
+  QuestionModel(question: 'What is the capital of Japan?', options: ['Seoul', 'Beijing', 'Tokyo', 'Bangkok']),
+  QuestionModel(question: 'How many bones are in the adult human body?', options: ['106', '206', '306', '186']),
+  QuestionModel(question: 'Which planet is closest to the Sun?', options: ['Venus', 'Earth', 'Mercury', 'Mars']),
+  QuestionModel(question: 'What is the largest mammal?', options: ['Elephant', 'Blue Whale', 'Giraffe', 'Hippopotamus']),
+  QuestionModel(question: 'What language has the most native speakers?', options: ['English', 'Spanish', 'Mandarin Chinese', 'Hindi']),
+  QuestionModel(question: 'What is the boiling point of water in Celsius?', options: ['90°C', '100°C', '110°C', '120°C']),
+  QuestionModel(question: 'Which country is known as the Land of the Rising Sun?', options: ['China', 'South Korea', 'Japan', 'Thailand']),
+  QuestionModel(question: 'What is the longest river in the world?', options: ['Amazon', 'Nile', 'Yangtze', 'Mississippi']),
+  QuestionModel(question: 'How many planets are in our solar system?', options: ['7', '8', '9', '10']),
+  QuestionModel(question: 'What is the hardest natural substance on Earth?', options: ['Gold', 'Iron', 'Diamond', 'Platinum']),
+  QuestionModel(question: 'Which blood type is a universal donor?', options: ['A+', 'B+', 'AB+', 'O-']),
+  QuestionModel(question: 'What is the capital of Australia?', options: ['Sydney', 'Melbourne', 'Canberra', 'Perth']),
+];
